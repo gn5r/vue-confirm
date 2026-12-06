@@ -20,7 +20,7 @@
     "@gn5r/vue-confirm": "workspace:*",
     "pinia": "^4.0.3",
     "vue": "^3.5.44",
-    "vue-i18n": "^11.4.16"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@shikijs/transformers": "4.5.0",

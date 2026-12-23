@@ -268,7 +268,7 @@ importers:
         version: 4.5.0
       vitepress:
         specifier: ^1.6.4
-        version: 1.6.4(@algolia/client-search@5.48.0)(@types/node@26.6.2)(jiti@1.21.0)(postcss@8.5.28)(sass@1.105.0)(search-insights@2.17.3)(terser@5.30.3)(typescript@5.9.3)(yaml@2.6.1)
+        version: 1.6.4(@algolia/client-search@5.48.0)(@types/node@26.6.2)(jiti@1.21.0)(postcss@8.5.32)(sass@1.105.0)(search-insights@2.17.3)(terser@5.30.3)(typescript@5.9.3)(yaml@2.6.1)
 
   packages/v-confirm:
     devDependencies:
@@ -3155,8 +3155,8 @@ packages:
     peerDependencies:
       postcss: ^8.5.10
 
-  postcss-selector-parser@7.1.6:
-    resolution: {integrity: sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw==}
+  postcss-selector-parser@7.2.1:
+    resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
 
   postcss-svgo@7.1.2:
@@ -5831,7 +5831,7 @@ snapshots:
       eslint: 10.13.0(jiti@1.21.0)
       natural-compare: 1.4.0
       nth-check: 2.1.1
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
       semver: 7.7.4
       vue-eslint-parser: 10.4.0(eslint@10.13.0(jiti@1.21.0))
       xml-name-validator: 4.0.0
@@ -6489,7 +6489,7 @@ snapshots:
   postcss-calc@10.1.1(postcss@8.5.32):
     dependencies:
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
   postcss-colormin@7.0.9(postcss@8.5.32):
@@ -6509,7 +6509,7 @@ snapshots:
   postcss-discard-comments@7.0.7(postcss@8.5.32):
     dependencies:
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   postcss-discard-duplicates@7.0.3(postcss@8.5.32):
     dependencies:
@@ -6535,7 +6535,7 @@ snapshots:
       caniuse-api: 3.0.0
       cssnano-utils: 5.0.2(postcss@8.5.32)
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   postcss-minify-font-values@7.0.2(postcss@8.5.32):
     dependencies:
@@ -6562,7 +6562,7 @@ snapshots:
       caniuse-api: 3.0.0
       cssesc: 3.0.0
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   postcss-normalize-charset@7.0.2(postcss@8.5.32):
     dependencies:
@@ -6626,9 +6626,8 @@ snapshots:
       postcss: 8.5.32
       postcss-value-parser: 4.2.0
 
-  postcss-selector-parser@7.1.6:
+  postcss-selector-parser@7.2.1:
     dependencies:
-      cssesc: 3.0.0
       util-deprecate: 1.0.2
 
   postcss-svgo@7.1.2(postcss@8.5.32):
@@ -6640,7 +6639,7 @@ snapshots:
   postcss-unique-selectors@7.0.6(postcss@8.5.32):
     dependencies:
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   postcss-value-parser@4.2.0: {}
 
@@ -6854,7 +6853,7 @@ snapshots:
     dependencies:
       browserslist: 4.29.0
       postcss: 8.5.32
-      postcss-selector-parser: 7.1.6
+      postcss-selector-parser: 7.2.1
 
   superjson@2.2.6:
     dependencies:
@@ -7042,7 +7041,7 @@ snapshots:
       terser: 5.30.3
       yaml: 2.6.1
 
-  vitepress@1.6.4(@algolia/client-search@5.48.0)(@types/node@26.6.2)(jiti@1.21.0)(postcss@8.5.28)(sass@1.105.0)(search-insights@2.17.3)(terser@5.30.3)(typescript@5.9.3)(yaml@2.6.1):
+  vitepress@1.6.4(@algolia/client-search@5.48.0)(@types/node@26.6.2)(jiti@1.21.0)(postcss@8.5.32)(sass@1.105.0)(search-insights@2.17.3)(terser@5.30.3)(typescript@5.9.3)(yaml@2.6.1):
     dependencies:
       '@docsearch/css': 3.8.2
       '@docsearch/js': 3.8.2(@algolia/client-search@5.48.0)(search-insights@2.17.3)
@@ -7063,7 +7062,7 @@ snapshots:
       vite: 6.4.3(@types/node@26.6.2)(jiti@1.21.0)(sass@1.105.0)(terser@5.30.3)(yaml@2.6.1)
       vue: 3.5.44(typescript@5.9.3)
     optionalDependencies:
-      postcss: 8.5.28
+      postcss: 8.5.32
     transitivePeerDependencies:
       - '@algolia/client-search'
       - '@types/node'
